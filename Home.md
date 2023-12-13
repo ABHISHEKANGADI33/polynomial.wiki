@@ -36,6 +36,9 @@ Print the predictions\
 print("Predictions:")\
 for i in range(len(predictions)):\
     print(f"Sample {i + 1}: {predictions[i]}")
+
+
+
 ![download](https://github.com/ABHISHEKANGADI33/polynomial/assets/105427401/c2962ee3-3183-48fa-bdf9-64bad94b9207)
 Predictions:
 Sample 1: 98.00000000000001
